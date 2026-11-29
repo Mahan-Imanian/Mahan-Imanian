@@ -1,4 +1,4 @@
-<img alt="Mahan Imanian, founder of CoderSays. Developer tools and browser software. Beside the name, fine threads of light meet at a bright point, shifting from violet through teal to amber." src="assets/header-scene.jpg" width="100%">
+<img alt="Mahan Imanian, founder of CoderSays. Developer tools and browser software. Beside the name, a streak of light on a dark background shifts from violet through teal to amber." src="assets/header-scene.jpg" width="100%">
 
 Founder of [CoderSays](https://codersays.com/). Built Protonaut, Stride, Netcheck, LiveDash and QueueTTS.
 
