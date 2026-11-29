@@ -1,6 +1,6 @@
 <img alt="Mahan Imanian, founder of CoderSays. Developer tools and browser software. Beside the name, fine threads of light meet at a bright point, shifting from violet through teal to amber." src="assets/header-scene.jpg" width="100%">
 
-Hi, stranger! I'm Mahan. I spend most of my time building tools for developers and businesses. A sucker for computer science and AI. Been happily building SaaS & PaaS products for clients since 2021 :D
+Founder of [CoderSays](https://codersays.com/). Built Protonaut, Stride, Netcheck, LiveDash and QueueTTS.
 
 <p><a href="https://codersays.com">codersays.com</a> · <a href="https://www.linkedin.com/in/mahan-imanian">LinkedIn</a></p>
 
