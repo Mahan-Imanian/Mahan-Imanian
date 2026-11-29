@@ -1,4 +1,4 @@
-<img alt="Mahan Imanian, founder of CoderSays. Developer tools and browser software. Beside the name, a sheet of graph paper in a shaft of warm light, with a pencil route stepping across it to a circled point." src="assets/header-scene.jpg" width="100%">
+<img alt="Mahan Imanian, founder of CoderSays. Developer tools and browser software. Beside the name, a streak of light on a dark background shifts from violet through teal to amber." src="assets/header-scene.jpg" width="100%">
 
 Hi, stranger! I'm Mahan. I spend most of my time building tools for developers and businesses. A sucker for computer science and AI. Been happily building SaaS & PaaS products for clients since 2021 :D
 
