@@ -4,9 +4,9 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
 
 <br>
 
-<a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay for Windows. Test every server. Connect to the fastest. A fast client for your own Xray servers, with real delay tests and switching that keeps you connected. VPN mode, subscriptions, signed updates. Beside it, the TunRay window: nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/featured-tunray.png" width="100%"></a>
+<a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay for Windows. Test every server. Connect to the fastest. Tests 20 servers in 0.15 s, connects in milliseconds, and sends your bank and other chosen sites around the VPN with one click. Written in Rust, one-click direct sites, VPN mode. Beside it, the TunRay window: nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/featured-tunray.png" width="100%"></a>
 
-<p align="center"><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download TunRay</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · <a href="https://github.com/Mahan-Imanian/tunray">Source</a><br><sub>Windows 10 and 11 · Rust, Tauri, React · GPL-3.0</sub></p>
+<p align="center"><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download TunRay</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · <a href="https://github.com/Mahan-Imanian/tunray">Source</a> · <a href="https://github.com/Mahan-Imanian/tunray/blob/main/docs/benchmark.md">Benchmark</a><br><sub>Windows 10 and 11 · Rust, Tauri, React · GPL-3.0</sub></p>
 
 <br>
 
