@@ -1,6 +1,22 @@
 <img alt="Mahan Imanian, founder of CoderSays. Know what’s worth building before you build it. Beside the name, a streak of light on a dark background shifts from violet through teal to amber." src="assets/header-scene.jpg" width="100%">
 
-Founder of [CoderSays](https://codersays.com/). Built Protonaut, Stride, Netcheck, TunRay, LiveDash and QueueTTS. Connect with me on [LinkedIn](https://www.linkedin.com/in/mahan-imanian).
+Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride, Netcheck, LiveDash and QueueTTS. Connect with me on [LinkedIn](https://www.linkedin.com/in/mahan-imanian).
+
+<br>
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay: Test every server. Connect to the fastest. A fast Windows client for your own Xray servers, with real delay tests, switching without dropping, VPN mode and signed updates. Beside it, the server list with nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/hero-tunray.jpg" width="100%"></a>
+      <h3><a href="https://github.com/Mahan-Imanian/tunray">TunRay</a></h3>
+      <p>A Windows client for your own Xray servers. It tests every server with a real request through Xray, not just a ping, and ranks them by delay. When you switch, the new server is checked first, and if it doesn&#39;t answer you stay on the old one. It reconnects after sleep or a network change, updates itself from signed releases, and runs in English, Persian, Chinese and Russian.
+</p>
+      <p>A Rust engine with a Windows service for VPN mode, under a Tauri and React window. App ports, Whole PC or VPN mode; VLESS with REALITY and XHTTP, VMess, Trojan, Shadowsocks, Hysteria2 and WireGuard; subscriptions, QR codes, and import from v2rayN, NekoRay and Throne.
+</p>
+      <p><sub><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · Windows 10 and 11 · Rust, Tauri, React, TypeScript · GPL-3.0</sub></p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -51,15 +67,6 @@ Founder of [CoderSays](https://codersays.com/). Built Protonaut, Stride, Netchec
       <p>Save an article with a shortcut and it joins a queue to be read aloud, in order, using the voices already on the machine. Close the tab or restart the browser and it resumes at the sentence you left. Menus, cookie banners and comments are left out of what it reads.
 </p>
       <p><sub>Chrome extension · Manifest V3 · JavaScript, HTML, CSS</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay: Test every server. Connect to the fastest. Beside it, the server list with nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/tile-tunray.jpg" width="100%"></a>
-      <h3><a href="https://github.com/Mahan-Imanian/tunray">TunRay</a></h3>
-      <p>A Windows client for your own Xray servers. It tests every server with a real request and ranks them by delay. When you switch, the new server is checked first, and if it doesn&#39;t answer you stay on the old one. App ports, Whole PC or VPN mode, in English, Persian, Chinese and Russian.
-</p>
-      <p><sub><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download</b></a> · Windows 10 and 11 · Rust, Tauri, React, TypeScript · GPL-3.0</sub></p>
     </td>
   </tr>
 </table>
