@@ -4,19 +4,9 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
 
 <br>
 
-<table>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay: Test every server. Connect to the fastest. A fast Windows client for your own Xray servers, with real delay tests, switching without dropping, VPN mode and signed updates. Beside it, the server list with nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/hero-tunray.jpg" width="100%"></a>
-      <h3><a href="https://github.com/Mahan-Imanian/tunray">TunRay</a></h3>
-      <p>A Windows client for your own Xray servers. It tests every server with a real request through Xray, not just a ping, and ranks them by delay. When you switch, the new server is checked first, and if it doesn&#39;t answer you stay on the old one. It reconnects after sleep or a network change, updates itself from signed releases, and runs in English, Persian, Chinese and Russian.
-</p>
-      <p>A Rust engine with a Windows service for VPN mode, under a Tauri and React window. App ports, Whole PC or VPN mode; VLESS with REALITY and XHTTP, VMess, Trojan, Shadowsocks, Hysteria2 and WireGuard; subscriptions, QR codes, and import from v2rayN, NekoRay and Throne.
-</p>
-      <p><sub><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · Windows 10 and 11 · Rust, Tauri, React, TypeScript · GPL-3.0</sub></p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay for Windows. Test every server. Connect to the fastest. A fast client for your own Xray servers, with real delay tests and switching that keeps you connected. VPN mode, subscriptions, signed updates. Beside it, the TunRay window: nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/featured-tunray.png" width="100%"></a>
+
+<p align="center"><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download TunRay</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · <a href="https://github.com/Mahan-Imanian/tunray">Source</a><br><sub>Windows 10 and 11 · Rust, Tauri, React · GPL-3.0</sub></p>
 
 <br>
 
