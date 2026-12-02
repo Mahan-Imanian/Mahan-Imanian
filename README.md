@@ -4,7 +4,7 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
 
 <br>
 
-<a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay. Test every server. Connect to the fastest. 0.15 s to test 20 servers, under 25 ms gap when switching, 1 click to send a site around the VPN. Faster than v2rayN in every test we ran. Beside it, the TunRay window tilted slightly: nine servers ranked by delay, the fastest at 86 ms and connected, three marked failed, and Protected in the sidebar." src="assets/featured-tunray.png" width="100%"></a>
+<a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay, for Windows, free and open source. 11× faster. Find the VPN server that works, in a blink. 20 ms offline when switching, 1 click to send a site around the VPN, measured against v2rayN on the same PC and servers. Beside it, a tilted panel of servers ranked by delay, Frankfurt connected at 52 ms, Tokyo failed, and a badge reading 0.16 s, 20 servers tested." src="assets/featured-tunray.png" width="100%"></a>
 
 <p align="center"><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download TunRay</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · <a href="https://github.com/Mahan-Imanian/tunray">Source</a> · <a href="https://github.com/Mahan-Imanian/tunray/blob/main/docs/benchmark.md">Benchmark</a><br><sub>Windows 10 and 11 · Rust, Tauri, React · GPL-3.0</sub></p>
 
