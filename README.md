@@ -6,7 +6,7 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
 
 <a href="https://github.com/Mahan-Imanian/tunray"><img alt="TunRay. 40× faster. A super lightning-fast Xray client for Windows, on a dark background lit with teal beams. Beside it, the TunRay window at an angle: servers ranked by delay, the fastest at 86 ms and connected, three marked failed." src="assets/featured-tunray.png" width="100%"></a>
 
-<p align="center"><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download TunRay</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · <a href="https://github.com/Mahan-Imanian/tunray">Source</a> · <a href="https://github.com/Mahan-Imanian/tunray/blob/main/docs/benchmark.md">Benchmark</a><br><sub>Windows 10 and 11 · Rust, Tauri, React · GPL-3.0</sub></p>
+<p align="center"><a href="https://github.com/Mahan-Imanian/tunray/releases/latest"><b>Download TunRay</b></a> · <a href="https://mahan-imanian.github.io/tunray/">Website</a> · <a href="https://github.com/Mahan-Imanian/tunray">Source</a> · <a href="https://github.com/Mahan-Imanian/tunray/blob/main/docs/benchmark.md">Benchmark</a><br><sub>Windows 10 and 11 · <code>winget install MahanImanian.TunRay</code> · Rust, Tauri, React · PolyForm Shield</sub></p>
 
 <br>
 
