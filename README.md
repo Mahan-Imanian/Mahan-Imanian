@@ -70,9 +70,9 @@ Pull requests of mine that maintainers reviewed and merged.
 | Project | What I changed | Language | PR |
 | :-- | :-- | :-- | :-- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-static-web-server-dark.png"><img alt="" src="assets/oss-static-web-server.png" width="16" height="16"></picture>&nbsp;**[Static Web Server](https://github.com/static-web-server/static-web-server/pull/837)** | Kept the fallback page inside the root directory | Rust | [#837](https://github.com/static-web-server/static-web-server/pull/837) |
-| <img alt="" src="assets/oss-grafana.png" width="16" height="16">&nbsp;**[Grafana](https://github.com/grafana/grafana/pull/137072)** | Added a <i>Reverse colors</i> option to the by-value color schemes | TypeScript | [#137072](https://github.com/grafana/grafana/pull/137072) |
 | <img alt="" src="assets/oss-rustsec.png" width="16" height="16">&nbsp;**[RustSec](https://github.com/rustsec/rustsec/pull/1773)** | cargo-audit now says when an ignored advisory has been withdrawn | Rust | [#1773](https://github.com/rustsec/rustsec/pull/1773) |
 | <img alt="" src="assets/oss-chitchatter.png" width="16" height="16">&nbsp;**[Chitchatter](https://github.com/jeremyckahn/chitchatter/pull/671)** | Enabled <code>noUncheckedIndexedAccess</code> and fixed 204 type errors | TypeScript | [#671](https://github.com/jeremyckahn/chitchatter/pull/671) |
+| <img alt="" src="assets/oss-grafana.png" width="16" height="16">&nbsp;**[Grafana](https://github.com/grafana/grafana/pull/137072)** | Added a <i>Reverse colors</i> option to the by-value color schemes | TypeScript | [#137072](https://github.com/grafana/grafana/pull/137072) |
 
 <br>
 
