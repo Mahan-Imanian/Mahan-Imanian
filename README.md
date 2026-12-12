@@ -15,14 +15,14 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://codersays.com"><img alt="CoderSays: Know what’s worth building before you build it. Beside it, a real opportunity page, A CI check that catches agent skill updates that change behaviour, tagged Worth a test, with its claim bar and research steps." src="assets/tile-codersays.jpg" width="100%"></a>
       <h3><a href="https://codersays.com">CoderSays</a></h3>
-      <p><b>Stop guessing what to build.</b> It reads changelogs and public code, separates what a source states from what is inferred, and ends every idea with a verdict. Most get a no, and you see exactly why.
+      <p><b>Stop guessing what to build.</b> It reads changelogs and public code, separates what a source states from what is inferred, and ends every idea with a verdict. When the answer is no, you see the evidence.
 </p>
       <p><sub><a href="https://codersays.com"><b>Live site</b></a> · Web platform · Laravel, Inertia, React, Tailwind CSS</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/Stride"><img alt="Stride, an algorithm lab for lectures: five experiments on a blackboard. The largest asks which of Dijkstra and A* does less work for the same shortest path, 658 cells against 295. Beside it, BFS in a maze, quicksort on sorted input, Prim building a spanning tree, and k-means from a bad start, each with its question and result." src="assets/tile-stride.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/Stride">Stride</a></h3>
-      <p><b>See how algorithms actually think.</b> Every step plays back beside the queue, heap or call stack, captioned with the real values. Race two algorithms on the same input and watch one do less work.
+      <p><b>See how algorithms actually work.</b> Every step plays back beside the queue, heap or call stack, captioned with the real values. Race two algorithms on the same input and watch one do less work.
 </p>
       <p><sub><a href="https://mahan-imanian.github.io/Stride/"><b>Live demo</b></a> · React, TypeScript, Vite · MIT</sub></p>
     </td>
@@ -31,7 +31,7 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/netcheck"><img alt="Netcheck: Ping every CS2 region before you queue. Beside it, the verdict screen: Vienna, pinned, 83 ms average with 0% loss, every ping charted, Re-check above Launch CS2, and the region map." src="assets/tile-netcheck.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/netcheck">Netcheck</a></h3>
-      <p><b>Pick the right server before you queue.</b> Netcheck pings every CS2 region, traces the route to the fastest one and tells you in plain words where your lag comes from. Your Wi-Fi, your ISP or the line out of the country. In 11 languages, Persian included.
+      <p><b>Pick the right server before you queue.</b> Netcheck pings every CS2 region, traces the route to the fastest one and tells you in plain words where your lag comes from. Your Wi-Fi, your ISP or the line out of the country. It speaks 11 languages.
 </p>
       <p><sub><a href="https://github.com/Mahan-Imanian/netcheck/releases/latest"><b>Download</b></a> · Windows 11 · Rust, Tauri, React, TypeScript · MIT</sub></p>
     </td>
@@ -47,14 +47,14 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/LiveDash"><img alt="LiveDash: Find any page by the one line you remember. Beside it, the new tab over a photo of a river city at dusk, with the search line and a sentence read six days ago." src="assets/tile-livedash.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/LiveDash">LiveDash</a></h3>
-      <p><b>Remember a sentence. Get the page back.</b> Your new tab searches everything you've read and opens the page right at that line. It all stays on your computer. No account, no server, no AI.
+      <p><b>Remember a sentence. Get the page back.</b> Your new tab searches everything you've read and opens the page right at that line. Everything stays on your computer, and there is nothing to sign up for.
 </p>
       <p><sub>Chrome extension · React, TypeScript, WXT · MIT</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/QueueTTS"><img alt="QueueTTS: Save it now. Hear it later, mid-sentence. Beside it, the side panel next to a news article, with the sentence being read in large type and the spoken word underlined." src="assets/tile-queuetts.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/QueueTTS">QueueTTS</a></h3>
-      <p><b>Your reading list, read to you.</b> Save an article with a shortcut and it plays in order, in your computer's own voices. Restart Chrome and it picks up mid-sentence. Menus and cookie banners stay silent.
+      <p><b>Your reading list, read to you.</b> Save an article with a shortcut and it plays in order, in your computer's own voices. Restart Chrome and it picks up mid-sentence. It reads the article and skips the clutter around it.
 </p>
       <p><sub>Chrome extension · Manifest V3 · JavaScript, HTML, CSS</sub></p>
     </td>
