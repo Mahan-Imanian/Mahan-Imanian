@@ -15,14 +15,14 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://codersays.com"><img alt="CoderSays: Know what’s worth building before you build it. Beside it, a real opportunity page, A CI check that catches agent skill updates that change behaviour, tagged Worth a test, with its claim bar and research steps." src="assets/tile-codersays.jpg" width="100%"></a>
       <h3><a href="https://codersays.com">CoderSays</a></h3>
-      <p>Research for deciding what to build next. Changelogs and public code go in; claims come out tagged by whether a source states them or they are inference. Each opportunity ends in a verdict, and most of those are refusals, published with the working shown.
+      <p>Find out if an idea is worth building before you build it. Every idea is researched from changelogs and public code, each claim is marked as sourced or inferred, and it ends in a verdict. Most verdicts are no, and the reasoning is published either way.
 </p>
       <p><sub><a href="https://codersays.com"><b>Live site</b></a> · Web platform · Laravel, Inertia, React, Tailwind CSS</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/Stride"><img alt="Stride, an algorithm lab for lectures: five experiments on a blackboard. The largest asks which of Dijkstra and A* does less work for the same shortest path, 658 cells against 295. Beside it, BFS in a maze, quicksort on sorted input, Prim building a spanning tree, and k-means from a bad start, each with its question and result." src="assets/tile-stride.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/Stride">Stride</a></h3>
-      <p>An algorithm lab for lectures and self-study. It records every step of a run and plays it back beside the queue, heap or call stack, and two algorithms can run on the same input to compare their counts. Each step has a caption with the actual values.
+      <p>Watch an algorithm work, one step at a time. Every run is recorded and played back beside its queue, heap or call stack, with captions that show the real values. Give two algorithms the same input and see which one does less work to get there.
 </p>
       <p><sub><a href="https://mahan-imanian.github.io/Stride/"><b>Live demo</b></a> · React, TypeScript, Vite · MIT</sub></p>
     </td>
@@ -31,14 +31,14 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/netcheck"><img alt="Netcheck: Ping every CS2 region before you queue. Beside it, the verdict screen: Vienna, pinned, 83 ms average with 0% loss, every ping charted, Re-check above Launch CS2, and the region map." src="assets/tile-netcheck.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/netcheck">Netcheck</a></h3>
-      <p>Pings every Counter-Strike 2 server region before you queue, with jitter and packet loss for each, then traces the route to the fastest one. It says in plain words whether the lag is your Wi-Fi, your ISP or the link out of the country, and what to do about it, in 11 languages including Persian.
+      <p>Know which Counter-Strike 2 region to pick before you queue. It pings every region, measures jitter and packet loss, and traces the route to the fastest one. If you lag, it tells you in plain words whether it's your Wi-Fi, your ISP or the link out of the country, and what to do about it. In 11 languages.
 </p>
       <p><sub><a href="https://github.com/Mahan-Imanian/netcheck/releases/latest"><b>Download</b></a> · Windows 11 · Rust, Tauri, React, TypeScript · MIT</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/protonaut"><img alt="Protonaut: Catch Proton crashes on every pull request. Beside it, the comment it posts on a PR: 2 checks failed, crashed after 1.8 s with the Wine crash line, and the checks it could not test." src="assets/tile-protonaut.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/protonaut">Protonaut</a></h3>
-      <p>Runs a Windows game build under GE-Proton in CI. If a change makes the game crash or render black, the pull request goes red with the crash line, screenshots and a command to reproduce the run, no Steam Deck required. Independent project, not affiliated with Valve.
+      <p>Catch it in CI when a change breaks your Windows game under Proton. It runs the build with GE-Proton, and if the game crashes or renders black, the pull request turns red with the crash line, screenshots and a command to reproduce the run. No Steam Deck needed. Not affiliated with Valve.
 </p>
       <p><sub><a href="https://mahan-imanian.github.io/protonaut/"><b>Website</b></a> · <a href="https://github.com/Mahan-Imanian/protonaut-demo/pull/1">Live demo PR</a> · Rust · Apache-2.0</sub></p>
     </td>
@@ -47,14 +47,14 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/LiveDash"><img alt="LiveDash: Find any page by the one line you remember. Beside it, the new tab over a photo of a river city at dusk, with the search line and a sentence read six days ago." src="assets/tile-livedash.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/LiveDash">LiveDash</a></h3>
-      <p>A Chrome new tab that finds any page you've read by a sentence you remember. It keeps the text of pages you read on your computer, shows the matching sentence with when you read it, and opens the page at that sentence. No account, no server, no AI.
+      <p>Find any page you've read by the one sentence you remember. Your new tab keeps the text of pages you read on your computer, shows the matching sentence and when you read it, and opens the page at that line. No account, no server, no AI.
 </p>
       <p><sub>Chrome extension · React, TypeScript, WXT · MIT</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/QueueTTS"><img alt="QueueTTS: Save it now. Hear it later, mid-sentence. Beside it, the side panel next to a news article, with the sentence being read in large type and the spoken word underlined." src="assets/tile-queuetts.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/QueueTTS">QueueTTS</a></h3>
-      <p>Save an article with a shortcut and it joins a queue to be read aloud, in order, using the voices already on the machine. Close the tab or restart the browser and it resumes at the sentence you left. Menus, cookie banners and comments are left out of what it reads.
+      <p>Save an article now and listen to it later. A shortcut adds it to your queue, and it's read aloud in order with the voices already on your computer. Close the tab or restart Chrome and it resumes mid-sentence. Menus, cookie banners and comments are skipped.
 </p>
       <p><sub>Chrome extension · Manifest V3 · JavaScript, HTML, CSS</sub></p>
     </td>
