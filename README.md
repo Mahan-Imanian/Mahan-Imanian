@@ -69,6 +69,8 @@ Pull requests of mine that maintainers reviewed and merged.
 
 | Project | What I changed | Language | PR |
 | :-- | :-- | :-- | :-- |
+| <img alt="" src="assets/oss-lychee.png" width="16" height="16">&nbsp;**[lychee](https://github.com/lycheeverse/lychee/pull/2372)** | Fixed a Clippy lint that failed CI on every PR | Rust | [#2372](https://github.com/lycheeverse/lychee/pull/2372) |
+| <img alt="" src="assets/oss-insta.png" width="16" height="16">&nbsp;**[insta](https://github.com/mitsuhiko/insta/pull/971)** | Stopped <code>--exclude</code> from deleting the excluded packages' snapshots | Rust | [#971](https://github.com/mitsuhiko/insta/pull/971) |
 | <img alt="" src="assets/oss-onefetch.png" width="16" height="16">&nbsp;**[onefetch](https://github.com/o2sh/onefetch/pull/1956)** | Made <code>--http-url</code> convert <code>ssh://</code> remotes | Rust | [#1956](https://github.com/o2sh/onefetch/pull/1956) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-static-web-server-dark.png"><img alt="" src="assets/oss-static-web-server.png" width="16" height="16"></picture>&nbsp;**[Static Web Server](https://github.com/static-web-server/static-web-server/pull/838)** | Let custom header rules match the fallback page | Rust | [#838](https://github.com/static-web-server/static-web-server/pull/838) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-static-web-server-dark.png"><img alt="" src="assets/oss-static-web-server.png" width="16" height="16"></picture>&nbsp;**[Static Web Server](https://github.com/static-web-server/static-web-server/pull/837)** | Kept the fallback page inside the root directory | Rust | [#837](https://github.com/static-web-server/static-web-server/pull/837) |
