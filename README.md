@@ -69,6 +69,7 @@ Pull requests of mine that maintainers reviewed and merged.
 
 | Project | What I changed | Language | PR |
 | :-- | :-- | :-- | :-- |
+| <img alt="" src="assets/oss-php-cs-fixer.png" width="16" height="16">&nbsp;**[PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10040)** | Stopped fixers from breaking <code>&amp;get</code> and <code>final</code> property hooks | PHP | [#10040](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10040) |
 | <img alt="" src="assets/oss-lychee.png" width="16" height="16">&nbsp;**[lychee](https://github.com/lycheeverse/lychee/pull/2372)** | Fixed a Clippy lint that failed CI on every PR | Rust | [#2372](https://github.com/lycheeverse/lychee/pull/2372) |
 | <img alt="" src="assets/oss-insta.png" width="16" height="16">&nbsp;**[insta](https://github.com/mitsuhiko/insta/pull/971)** | Stopped <code>--exclude</code> from deleting the excluded packages' snapshots | Rust | [#971](https://github.com/mitsuhiko/insta/pull/971) |
 | <img alt="" src="assets/oss-onefetch.png" width="16" height="16">&nbsp;**[onefetch](https://github.com/o2sh/onefetch/pull/1956)** | Made <code>--http-url</code> convert <code>ssh://</code> remotes | Rust | [#1956](https://github.com/o2sh/onefetch/pull/1956) |
