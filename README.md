@@ -54,7 +54,7 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
     <td width="50%" valign="top">
       <a href="https://github.com/Mahan-Imanian/QueueTTS"><img alt="QueueTTS: Save it now. Hear it later, mid-sentence. Beside it, the side panel next to a news article, with the sentence being read in large type and the spoken word underlined." src="assets/tile-queuetts.jpg" width="100%"></a>
       <h3><a href="https://github.com/Mahan-Imanian/QueueTTS">QueueTTS</a></h3>
-      <p><b>Your reading list, read to you.</b> One shortcut queues an article, read in your computer's own voices. Restart Chrome and it picks up mid-sentence. Cookie banners and comments are never read aloud.
+      <p><b>Your reading list, read to you.</b> One shortcut queues an article, read in your computer's own voices. Restart Chrome and it picks up mid-sentence. Catch up on your reading while you cook, commute or walk.
 </p>
       <p><sub>Chrome extension · Manifest V3 · JavaScript, HTML, CSS</sub></p>
     </td>
