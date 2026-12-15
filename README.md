@@ -69,6 +69,7 @@ Pull requests of mine that maintainers reviewed and merged.
 
 | Project | What I changed | Language | PR |
 | :-- | :-- | :-- | :-- |
+| <img alt="" src="assets/oss-ast-grep.png" width="16" height="16">&nbsp;**[ast-grep](https://github.com/ast-grep/ast-grep/pull/3172)** | Made rule <code>files</code> and <code>ignores</code> globs work in the editor on Windows | Rust | [#3172](https://github.com/ast-grep/ast-grep/pull/3172) |
 | <img alt="" src="assets/oss-knip.png" width="16" height="16">&nbsp;**[Knip](https://github.com/webpro-nl/knip/pull/2591)** | Made Sass folder imports resolve to their <code>index</code> files | TypeScript | [#2591](https://github.com/webpro-nl/knip/pull/2591) |
 | <img alt="" src="assets/oss-composer.png" width="16" height="16">&nbsp;**[Composer](https://github.com/composer/composer/pull/13377)** | Made <code>~&#92;</code> paths expand to the home directory on Windows | PHP | [#13377](https://github.com/composer/composer/pull/13377) |
 | <img alt="" src="assets/oss-php-cs-fixer.png" width="16" height="16">&nbsp;**[PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10040)** | Stopped fixers from breaking <code>&amp;get</code> and <code>final</code> property hooks | PHP | [#10040](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10040) |
