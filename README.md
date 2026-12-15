@@ -10,9 +10,7 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
 
 <br>
 
-### Featured projects
-
-Other apps and tools I designed and built.
+<img alt="Featured projects. Six more apps and tools I designed and built. Beside it, the six project cards at an angle: CoderSays, Stride, Netcheck, Protonaut, LiveDash and QueueTTS." src="assets/section-featured.jpg" width="100%">
 
 <table>
   <tr>
