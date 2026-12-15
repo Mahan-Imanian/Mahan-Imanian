@@ -10,6 +10,10 @@ Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride,
 
 <br>
 
+### Featured projects
+
+Other apps and tools I designed and built.
+
 <table>
   <tr>
     <td width="50%" valign="top">
