@@ -71,6 +71,7 @@ Pull requests of mine that maintainers reviewed and merged.
 
 | Project | What I changed | Language | PR |
 | :-- | :-- | :-- | :-- |
+| <img alt="" src="assets/oss-sqruff.png" width="16" height="16">&nbsp;**[sqruff](https://github.com/quarylabs/sqruff/pull/5466)** | Stopped the linter from crashing on function calls in Oracle SQL | Rust | [#5466](https://github.com/quarylabs/sqruff/pull/5466) |
 | <img alt="" src="assets/oss-bevy.png" width="16" height="16">&nbsp;**[Bevy](https://github.com/bevyengine/bevy/pull/27069)** | Fixed a migration guide title that failed CI on every PR | Markdown | [#27069](https://github.com/bevyengine/bevy/pull/27069) |
 | <img alt="" src="assets/oss-ast-grep.png" width="16" height="16">&nbsp;**[ast-grep](https://github.com/ast-grep/ast-grep/pull/3172)** | Made rule <code>files</code> and <code>ignores</code> globs work in the editor on Windows | Rust | [#3172](https://github.com/ast-grep/ast-grep/pull/3172) |
 | <img alt="" src="assets/oss-knip.png" width="16" height="16">&nbsp;**[Knip](https://github.com/webpro-nl/knip/pull/2591)** | Made Sass folder imports resolve to their <code>index</code> files | TypeScript | [#2591](https://github.com/webpro-nl/knip/pull/2591) |
