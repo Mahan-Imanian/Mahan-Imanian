@@ -88,4 +88,4 @@ Pull requests of mine that maintainers reviewed and merged.
 
 <br>
 
-<p align="center"><sub>Open to collaboration on developer tools, browser software and CS / AI work · <a href="https://www.linkedin.com/in/mahan-imanian">LinkedIn</a></sub></p>
+<p align="center"><sub>Open to collaboration on developer tools, browser software and CS / AI work · <a href="https://www.linkedin.com/in/mahan-imanian">LinkedIn</a> · <a href="https://github.com/sponsors/Mahan-Imanian">Sponsor</a> · <a href="https://buymeacoffee.com/mahan.imanian">Buy me a coffee</a></sub></p>
