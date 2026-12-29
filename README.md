@@ -71,6 +71,7 @@ Pull requests of mine that maintainers reviewed and merged.
 
 | Project | What I changed | Language | PR |
 | :-- | :-- | :-- | :-- |
+| <img alt="" src="assets/oss-typescripttolua.png" width="16" height="16">&nbsp;**[TypeScriptToLua](https://github.com/TypeScriptToLua/TypeScriptToLua/pull/1788)** | Fixed <code>toSpliced(1)</code> removing nothing in the generated Lua | TypeScript | [#1788](https://github.com/TypeScriptToLua/TypeScriptToLua/pull/1788) |
 | <img alt="" src="assets/oss-sqruff.png" width="16" height="16">&nbsp;**[sqruff](https://github.com/quarylabs/sqruff/pull/5466)** | Stopped the linter from crashing on function calls in Oracle SQL | Rust | [#5466](https://github.com/quarylabs/sqruff/pull/5466) |
 | <img alt="" src="assets/oss-bevy.png" width="16" height="16">&nbsp;**[Bevy](https://github.com/bevyengine/bevy/pull/27069)** | Fixed a migration guide title that failed CI on every PR | Markdown | [#27069](https://github.com/bevyengine/bevy/pull/27069) |
 | <img alt="" src="assets/oss-ast-grep.png" width="16" height="16">&nbsp;**[ast-grep](https://github.com/ast-grep/ast-grep/pull/3172)** | Made rule <code>files</code> and <code>ignores</code> globs work in the editor on Windows | Rust | [#3172](https://github.com/ast-grep/ast-grep/pull/3172) |
