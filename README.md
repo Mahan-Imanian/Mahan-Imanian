@@ -4,7 +4,7 @@
   You may not use, copy or adapt any part of this without keeping this credit in your code. See LICENSE.
 -->
 
-<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/cards/header-phone-dark.svg"><source media="(max-width: 767px)" srcset="assets/cards/header-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards/header-dark.svg"><img alt="Mahan Imanian. Creator of CoderSays. I build fast desktop apps, browser extensions and developer tools. Beside the text, a hacker mask made of dots with bands of light rolling through it." src="assets/cards/header-light.svg" width="828"></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/cards/header-phone-dark.svg"><source media="(max-width: 767px)" srcset="assets/cards/header-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards/header-dark.svg"><img alt="Mahan Imanian. Creator of CoderSays. I build fast desktop apps, browser extensions and developer tools. Beside the text, a hooded figure made of dots. Its face is a pair of code symbols that blink and change." src="assets/cards/header-light.svg" width="828"></picture>
 <a href="https://codersays.com"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/cards/link-codersays-phone-dark.svg"><source media="(max-width: 767px)" srcset="assets/cards/link-codersays-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards/link-codersays-dark.svg"><img alt="codersays.com. Find out what’s worth building next." src="assets/cards/link-codersays-light.svg" width="828"></picture></a>
 
 ### Projects
