@@ -1,34 +1,61 @@
-Profile Cards Attribution License
+Profile Cards Attribution License, version 2
 
-Copyright (c) 2026 Mahan Imanian
+Copyright (c) 2026 Mahan Imanian. All rights reserved, except for the permission
+given below.
 
-You may use, copy, change and share the card designs, the animations and the
-code in this repository, for free, in personal or commercial work, on these
-conditions:
+"The work" means the card designs, the layout, the animations, the generated
+images, the README template and the code in this repository, in whole or in part.
 
-1. Credit in the code. Every file that contains this work, or a changed version
-   of it, must keep this comment where anyone reading the source can see it:
+NO CREDIT, NO PERMISSION
+
+You may not use, copy, change, publish, share or sell the work, or anything
+based on it, unless Mahan Imanian is credited in the code as described below.
+This has no exceptions. It applies to personal, educational and commercial use,
+to small parts, to changed, translated, traced or rewritten versions, and to
+versions made with automated or AI tools.
+
+If you give the credit, you may use the work for free on these conditions:
+
+1. Credit in the code. Every file that contains the work, or anything based on
+   it, must carry this comment at the top, in plain text that anyone reading the
+   source can see:
 
        Based on the profile cards by Mahan Imanian
        https://github.com/Mahan-Imanian/Mahan-Imanian
 
-   This includes generated SVG files. If a file format cannot hold comments, put
-   the credit in the README of the project that uses it.
+   This includes every generated SVG file and the README that shows the cards.
+   If a file format cannot hold a comment, the credit goes at the top of the
+   README of the project that uses it.
 
-2. Keep this license. Copies of a substantial part of this repository must
-   include this file.
+2. Keep the credit. You may not remove, hide, shorten, obscure or reword it, and
+   you may not remove it from files that already carry it. Build tools and
+   minifiers must be set up to keep it.
 
-3. No false claims. You may not present the original work as your own or suggest
-   that Mahan Imanian endorses your project.
+3. Pass it on. Anyone who gets the work from you is bound by the same
+   conditions. Copies must include this file, unchanged.
 
-If you break these conditions, your permission to use this work ends until you
-fix it.
+4. No false claims. You may not present the work as your own or suggest that
+   Mahan Imanian made or endorses your project.
 
-Not covered: the names, logos and screenshots of TunRay, CoderSays, Stride,
-Netcheck, Protonaut, LiveDash and QueueTTS, the logos and code excerpts of the
-open-source projects shown here, and the icons in cards/icons. They belong to
-their owners and keep their own terms. The land dots in cards/land-dots.json
-come from Netcheck and keep its terms.
+Only written permission from Mahan Imanian can waive any of these conditions.
 
-THIS WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+IF YOU BREAK THESE CONDITIONS
+
+Your permission ends at once, without notice. You must stop using the work and
+take down every copy you have published. Using the work without permission is
+copyright infringement, and Mahan Imanian may ask the site that hosts it to
+remove it, including through a DMCA takedown notice. Adding the credit later
+does not restore your permission unless Mahan Imanian agrees in writing.
+
+WHAT THIS DOES NOT COVER
+
+The names, logos and screenshots of TunRay, CoderSays, Stride, Netcheck,
+Protonaut, LiveDash and QueueTTS, the logos and code excerpts of the open-source
+projects shown here, the fonts, and the icons in cards/icons. They belong to
+their owners, keep their own terms and are not licensed to you here.
+
+Nothing here limits rights that the law or GitHub's Terms of Service give you
+and that a license cannot take away.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
 THE AUTHOR IS NOT LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM ITS USE.
