@@ -1,6 +1,7 @@
 <img alt="Mahan Imanian, founder of CoderSays. Know what’s worth building before you build it. Beside the name, a streak of light on a dark background shifts from violet through teal to amber." src="assets/header-scene.jpg" width="100%">
 
 Founder of [CoderSays](https://codersays.com/). Built TunRay, Protonaut, Stride, Netcheck, LiveDash and QueueTTS. Connect with me on [LinkedIn](https://www.linkedin.com/in/mahan-imanian).
+
 If my apps help you, you can [sponsor me](https://github.com/sponsors/Mahan-Imanian) or [buy me a coffee](https://buymeacoffee.com/mahan.imanian).
 
 <br>
