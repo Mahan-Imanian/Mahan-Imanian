@@ -1,4 +1,4 @@
-Profile Cards Attribution License, version 2
+Profile Cards Attribution License, version 3
 
 Copyright (c) 2026 Mahan Imanian. All rights reserved, except for the permission
 given below.
@@ -29,7 +29,10 @@ If you give the credit, you may use the work for free on these conditions:
 
 2. Keep the credit. You may not remove, hide, shorten, obscure or reword it, and
    you may not remove it from files that already carry it. Build tools and
-   minifiers must be set up to keep it.
+   minifiers must be set up to keep it. The credit comments and the metadata in
+   the SVG files are copyright management information. Removing them can be a
+   separate violation of the law, such as 17 U.S.C. 1202 in the United States.
+   This applies equally when an AI tool removes them for you.
 
 3. Pass it on. Anyone who gets the work from you is bound by the same
    conditions. Copies must include this file, unchanged.
@@ -46,6 +49,11 @@ take down every copy you have published. Using the work without permission is
 copyright infringement, and Mahan Imanian may ask the site that hosts it to
 remove it, including through a DMCA takedown notice. Adding the credit later
 does not restore your permission unless Mahan Imanian agrees in writing.
+
+THE HEADER MARK IS NOT LICENSED
+
+The turning M/I solid in the header is Mahan Imanian's personal mark. You may
+not use it, or a changed version of it, with or without credit.
 
 WHAT THIS DOES NOT COVER
 
