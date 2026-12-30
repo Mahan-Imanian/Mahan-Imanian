@@ -1,0 +1,34 @@
+Profile Cards Attribution License
+
+Copyright (c) 2026 Mahan Imanian
+
+You may use, copy, change and share the card designs, the animations and the
+code in this repository, for free, in personal or commercial work, on these
+conditions:
+
+1. Credit in the code. Every file that contains this work, or a changed version
+   of it, must keep this comment where anyone reading the source can see it:
+
+       Based on the profile cards by Mahan Imanian
+       https://github.com/Mahan-Imanian/Mahan-Imanian
+
+   This includes generated SVG files. If a file format cannot hold comments, put
+   the credit in the README of the project that uses it.
+
+2. Keep this license. Copies of a substantial part of this repository must
+   include this file.
+
+3. No false claims. You may not present the original work as your own or suggest
+   that Mahan Imanian endorses your project.
+
+If you break these conditions, your permission to use this work ends until you
+fix it.
+
+Not covered: the names, logos and screenshots of TunRay, CoderSays, Stride,
+Netcheck, Protonaut, LiveDash and QueueTTS, the logos and code excerpts of the
+open-source projects shown here, and the icons in cards/icons. They belong to
+their owners and keep their own terms. The land dots in cards/land-dots.json
+come from Netcheck and keep its terms.
+
+THIS WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+THE AUTHOR IS NOT LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM ITS USE.
